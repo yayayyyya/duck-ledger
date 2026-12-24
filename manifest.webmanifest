@@ -1,1 +1,12 @@
-{"name":"鸭鸭记账","short_name":"鸭鸭记账","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#fcf6f7","theme_color":"#fcf6f7","icons":[{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"./apple-touch-icon.png","sizes":"180x180","type":"image/png","purpose":"any"}]}
+{
+  "name": "鸭鸭记账",
+  "short_name": "鸭鸭记账",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fcf6f7",
+  "theme_color": "#fcf6f7",
+  "icons": [
+    {"src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
